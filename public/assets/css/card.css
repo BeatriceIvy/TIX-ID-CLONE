@@ -1,0 +1,22 @@
+.card {
+    /* background: var(--card-bg-dynamic); */
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease;
+}
+
+.card-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.content-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}

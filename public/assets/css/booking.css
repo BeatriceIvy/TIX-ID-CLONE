@@ -1,0 +1,78 @@
+.booking-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background: var(--card-bg);
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Desain Layar Bioskop */
+.screen {
+    width: 100%;
+    height: 20px;
+    background: #e0e0e0;
+    margin: 20px 0 40px 0;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 6px 12px rgba(255,255,255,0.2);
+    color: #555;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 20px;
+}
+
+/* Grid Kursi Bioskop (Simetris) */
+.seating-layout {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr); /* 10 Kursi per baris */
+    gap: 10px;
+    justify-content: center;
+    margin: 0 auto 30px auto;
+    max-width: 500px;
+}
+
+/* Styling Tiap Kursi */
+.seat {
+    aspect-ratio: 1;
+    background-color: #1a2c4c;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.seat:hover {
+    background-color: #ff5722;
+}
+
+/* Kondisi Kursi Terpilih (Gunakan Vanilla JS nanti) */
+.seat.selected {
+    background-color: #ff5722;
+}
+
+/* Ringkasan Pembayaran */
+.checkout-panel {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.btn-pay {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+}
+.btn-pay:hover {
+    background-color: #1b5e20;
+}

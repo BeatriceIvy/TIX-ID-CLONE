@@ -1,0 +1,83 @@
+:root {
+    --primary-color: #f7f7f7;
+    --secondary-color: #333333;
+    --darker-blue: #001A3A;
+    --dark-blue: #192C4F;
+    --accent-color: #2877ff;
+
+    /* Buat variabel dinamis untuk background dan teks (Default: Light Mode) */
+    --bg-dynamic: var(--primary-color);
+    --text-dynamic: var(--secondary-color);
+    --card-bg-dynamic: #ffffff; 
+}
+
+body.dark-theme {
+    --bg-dynamic: var(--darker-blue);
+    --text-dynamic: var(--primary-color);
+    --card-bg-dynamic: var(--dark-blue);
+}
+
+*, html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--bg-dynamic); 
+    color: var(--text-dynamic);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+}
+
+.logo {
+    font-size: 54px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-left: 50px;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+header a {
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+    color: var(--text-dynamic);
+}
+
+li a {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+.navbar-btn {
+    background: linear-gradient(45deg, rgb(194, 177, 78) 70%, #ffffff) 30%;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+

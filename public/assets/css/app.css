@@ -1,0 +1,80 @@
+:root {
+    --primary-color: #f7f7f7;
+    --secondary-color: #333333;
+    --darker-blue: #001A3A;
+    --dark-blue: #192C4F;
+    --accent-color: #2877ff;
+
+    /* Buat variabel dinamis untuk background dan teks (Default: Light Mode) */
+    --bg-dynamic: var(--primary-color);
+    --text-dynamic: var(--secondary-color);
+    --card-bg-dynamic: #ffffff; 
+}
+
+body.dark-theme {
+    --bg-dynamic: var(--darker-blue);
+    --text-dynamic: var(--primary-color);
+    --card-bg-dynamic: var(--dark-blue);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+button {
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+body {
+    background: var(--bg-dynamic);
+    color: var(--text-dynamic);
+    font-family: 'Arial', sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--card-bg-dynamic);
+    color: var(--text-dynamic);
+    padding: 8px 14px;
+    border-radius: 8px;
+    
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 10px;
+}
+
+.btn-primary:hover {
+    transform: scale(1.1);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--text-dynamic);
+    border: 1px solid var(--text-dynamic);
+    padding: 8px 14px;
+    border-radius: 8px;
+    margin-left: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.btn-secondary:hover {
+    transform: scale(1.1);
+}
+
+.fa-play {
+    margin-right: 10px;
+}
+
+.fa-heart {
+    margin-right: 10px;
+}

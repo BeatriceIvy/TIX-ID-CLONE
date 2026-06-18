@@ -1,0 +1,201 @@
+:root {
+    --primary-color: #f7f7f7;
+    --secondary-color: #333333;
+    --darker-blue: #001A3A;
+    --dark-blue: #192C4F;
+    --accent-color: #2877ff;
+
+    /* Buat variabel dinamis untuk background dan teks (Default: Light Mode) */
+    --bg-dynamic: var(--primary-color);
+    --text-dynamic: var(--secondary-color);
+    --card-bg-dynamic: #ffffff; 
+    --dark-blue: var(--dark-blue);
+    --button-text:var(--primary-color);
+}
+
+body.dark-theme {
+    --bg-dynamic: var(--darker-blue);
+    --text-dynamic: var(--primary-color);
+    --card-bg-dynamic: var(--dark-blue);
+    --blue-dark: var(--primary-color);
+    --button-text:var(--dark-blue);
+}
+
+.hero-detail {
+    color: var(--text-dynamic);
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    height: 85vh;
+    background:
+        linear-gradient(
+            to right,
+            var(--bg-dynamic) 0%,
+            var(--bg-dynamic) 50%,
+            rgba(0, 26, 58, 0.85) 70%, /* Transisi ke warna biru gelap/latar */
+            rgba(0, 26, 58, 0) 100%
+        ),
+        var(--bg-poster);
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+}
+
+.detail-info {
+    margin-left: 30px;
+}
+
+.detail-info h1 {
+    margin-bottom: 15px;
+}
+
+.detail-poster {
+    min-width: 280px;
+    max-width: 300px;
+}
+
+.rating {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #FAB405;
+    margin-bottom: 15px;
+}
+
+.rating p {
+    color: #9e7100;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.vote {
+    color: grey;
+    font-weight: 500;
+}
+
+.direct {
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.text {
+    flex-direction: column;
+}
+
+.litle {
+    font-size: 10px;
+}
+
+.icon {
+    color: var(--blue-dark);
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.icon i {
+    font-size: 20px;
+}
+
+.normal {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+
+.detail-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+
+.detail-poster img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.detail-info {
+    flex: 2;
+    max-width: 500px;
+}
+
+/* Tab Tanggal H+ */
+.date-selector {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.date-btn {
+    padding: 10px 20px;
+    border: 2px solid #1a2c4c;
+    background: transparent;
+    color: var(--text-color);
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+
+.date-btn.active {
+    background-color: #ff5722;
+    border-color: #ff5722;
+    color: white;
+}
+
+/* Card Jadwal Bioskop & Peta */
+.cinema-schedule-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.cinema-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.cinema-info {
+    max-width: 70%;
+}
+
+.maps-link {
+    background: #4caf50;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.time-slots {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.time-btn {
+    background: #1a2c4c;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.time-btn:hover {
+    background: #ff5722;
+}

@@ -1,0 +1,40 @@
+/* Wadah utama carousel */
+.hero {
+  position: relative;
+  width: 100%;
+  margin: auto;
+  overflow: hidden; /* Menyembunyikan gambar di luar frame */
+  border-radius: 8px;
+}
+
+/* Wadah yang membungkus semua slide secara horizontal */
+.carousel {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease-in-out; /* Efek animasi bergeser */
+}
+
+/* Ukuran setiap gambar di dalam slide */
+.slide-item {
+  width: 100%;
+  flex-shrink: 0; /* Mencegah gambar menyusut */
+  object-fit: cover;
+}
+
+/* Styling untuk tombol navigasi kiri & kanan */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+.nav-btn:hover { background-color: rgba(0, 0, 0, 0.8); }

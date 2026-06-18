@@ -1,0 +1,35 @@
+:root {
+    --primary-color: #f7f7f7;
+    --secondary-color: #333333;
+    --darker-blue: #001A3A;
+    --dark-blue: #192C4F;
+    --accent-color: #2877ff;
+
+    /* Buat variabel dinamis untuk background dan teks (Default: Light Mode) */
+    --bg-dynamic: var(--primary-color);
+    --text-dynamic: var(--secondary-color);
+}
+
+
+.title-content {
+    color: var(--text-dynamic);
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dark-mode {
+    padding: 10px;
+    border-radius: 50%;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    z-index: 1000;
+}
