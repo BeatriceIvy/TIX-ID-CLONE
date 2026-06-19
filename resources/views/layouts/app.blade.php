@@ -10,6 +10,7 @@
     {{-- style --}}
     <link rel="stylesheet" href="{{ asset('assets/css/app.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/navbar.css') }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/footer.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/hero.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/card.css') }}">
@@ -28,7 +29,7 @@
         @yield('content')
     </main>
 
-    {{-- @include('layouts.footer') --}}
+    @include('components.footer')
 
     <script src="{{ asset('assets/js/app.js') }}"></script>
     <script>
@@ -60,5 +61,4 @@
         })();
     </script>
 </body>
-
 </html>

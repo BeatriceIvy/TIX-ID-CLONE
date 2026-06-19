@@ -16,13 +16,13 @@
         }
     </script>
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-50 transition-colors duration-300">
+<body class="bg-slate-50 text-slate-900 transition-colors duration-300">
 
-    <header class="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
-            <a href="#" class="text-2xl font-bold tracking-wider text-blue-600 dark:text-sky-400">TIX ID <span class="text-xs font-light px-2 py-1 rounded bg-blue-100 dark:bg-sky-950 text-blue-800 dark:text-sky-300">Dupe</span></a>
+            <a href="#" class="text-2xl font-bold tracking-wider text-blue-600">TIX ID <span class="text-xs font-light px-2 py-1 rounded bg-blue-100 text-blue-800">Dupe</span></a>
             
-            <button id="theme-btn" class="px-4 py-2 rounded-lg bg-slate-200 dark:bg-slate-800 hover:ring-2 ring-slate-400 text-sm font-medium transition-all">
+            <button id="theme-btn" class="px-4 py-2 rounded-lg bg-slate-200 hover:ring-2 ring-slate-400 text-sm font-medium transition-all">
                 🌙 Mode
             </button>
         </div>
